@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rouhy Wears - Elegant Women's Fashion in Coimbatore">
+    <meta name="theme-color" content="#f5e6e8">
+    <title>Rouhy Wears | Women's Fashion</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+</head>
+<body>
+    <!-- Top Banner -->
+    <div class="top-banner">
+        <p>✨ Free Shipping on Orders Above ₹999 | Use Code: ROUHY10 for 10% Off ✨</p>
+    </div>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">ROUHY</div>
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#shop">Shop</a>
+                <a href="#categories">Categories</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="nav-icons">
+                <button class="icon-btn cart-icon" id="cartBtn">
+                    🛒 <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="icon-btn profile-icon" id="profileBtn">👤</button>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#categories">Categories</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Elevate Your Style!</h1>
+            <p class="hero-subtitle">Discover elegant Kurtis, Co-ord Sets, Party Wear & more. Crafted for the modern woman who wears her confidence.</p>
+            <button class="btn-primary" onclick="document.getElementById('shop').scrollIntoView({behavior: 'smooth'})">Shop Now</button>
+        </div>
+    </section>
+
+    <!-- Promotional Banner -->
+    <section class="promo-banner">
+        <div class="promo-banner-content">
+            <img src="../Banner-img/Banner01.jpg" alt="Rouhy Wears Collection" class="promo-banner-img">
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="categories-section">
+        <h2 class="section-title">Shop by Category</h2>
+        <div class="categories-scroll">
+            <div class="category-item" data-category="kurtis">
+                <span class="category-icon">👗</span>
+                <span>Kurtis</span>
+            </div>
+            <div class="category-item" data-category="co-ord">
+                <span class="category-icon">👚</span>
+                <span>Co-ord Sets</span>
+            </div>
+            <div class="category-item" data-category="party">
+                <span class="category-icon">✨</span>
+                <span>Party Wear</span>
+            </div>
+            <div class="category-item" data-category="sharara">
+                <span class="category-icon">💃</span>
+                <span>Sharara</span>
+            </div>
+            <div class="category-item" data-category="western">
+                <span class="category-icon">👖</span>
+                <span>Western</span>
+            </div>
+            <div class="category-item" data-category="hijabs">
+                <span class="category-icon">🧕</span>
+                <span>Hijabs</span>
+            </div>
+            <div class="category-item" data-category="kids">
+                <span class="category-icon">👧</span>
+                <span>Kids Wear</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="shop" class="products-section">
+        <h2 class="section-title">Latest Collection</h2>
+        <div class="filter-tabs">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="kurtis">Kurtis</button>
+            <button class="filter-btn" data-filter="co-ord">Co-ord Sets</button>
+            <button class="filter-btn" data-filter="party">Party Wear</button>
+            <button class="filter-btn" data-filter="western">Western</button>
+        </div>
+        <div class="product-grid" id="productContainer">
+            <!-- Products will be dynamically injected here by app.js -->
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <div class="feature-item">
+            <span class="feature-icon">🚚</span>
+            <h3>Free Shipping</h3>
+            <p>On orders above ₹999</p>
+        </div>
+        <div class="feature-item">
+            <span class="feature-icon">🔄</span>
+            <h3>Easy Returns</h3>
+            <p>7 days return policy</p>
+        </div>
+        <div class="feature-item">
+            <span class="feature-icon">🔒</span>
+            <h3>Secure Payment</h3>
+            <p>100% secure transactions</p>
+        </div>
+        <div class="feature-item">
+            <span class="feature-icon">🎧</span>
+            <h3>24/7 Support</h3>
+            <p>We're here to help</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h2>ROUHY</h2>
+                <p class="footer-tagline">Elegance Redefined</p>
+            </div>
+            <div class="footer-info">
+                <p>📍 Karumbukadai, Saramedu Mainroad, Coimbatore</p>
+                <p>📱 Mobile: 8056857703, 9498109706</p>
+                <p>📸 Instagram: @Rouhywears</p>
+            </div>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#shop">Shop</a>
+                <a href="#categories">Categories</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Rouhy Wears. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div class="modal" id="cartModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Your Cart</h2>
+                <button class="close-btn" id="closeCartBtn">&times;</button>
+            </div>
+            <div class="modal-body" id="cartItems">
+                <p class="empty-cart">Your cart is empty</p>
+            </div>
+            <div class="modal-footer">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span id="cartTotal">₹0</span>
+                </div>
+                <button class="btn-primary btn-full">Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
